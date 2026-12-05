@@ -13,5 +13,8 @@
     "build": "pnpm --filter @openhunt/web build",
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm -r --if-present test"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
   }
 }
