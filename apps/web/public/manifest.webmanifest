@@ -1,0 +1,30 @@
+{
+  "name": "OpenHunt · Zero Retention AI Security Workbench",
+  "short_name": "OpenHunt",
+  "description": "Local-first security tools and browser labs. Zero uploads. Zero accounts. Zero tracking.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f1ec",
+  "theme_color": "#141413",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/openhunt-icon-400.png",
+      "sizes": "400x400",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/openhunt-icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

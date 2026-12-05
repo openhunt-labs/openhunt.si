@@ -1,0 +1,17 @@
+{
+  "name": "openhunt",
+  "private": true,
+  "version": "1.1.0",
+  "description": "OpenHunt: Zero Retention AI Security Workbench",
+  "license": "MIT",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @openhunt/web dev",
+    "build": "pnpm --filter @openhunt/web build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r --if-present test"
+  }
+}
